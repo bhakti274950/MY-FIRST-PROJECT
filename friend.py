@@ -1,0 +1,5 @@
+print("Hi! I am your friend here") 
+name = input("Your Name") 
+print("Hi", name, "nice to meet you") 
+print("Have nice day") 
+print(name, "keep smiling") 
